@@ -1,0 +1,23 @@
+# AC Infinity Controller GUI - Dependencies
+# Windows GUI Application for AC Infinity Controllers
+
+# GUI Framework
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# HTTP Client for Wi-Fi API (AI Controllers)
+aiohttp>=3.9.0
+async-timeout>=4.0.0
+
+# Bluetooth for Controller 69 Pro
+bleak>=0.21.0
+
+# CRC for Bluetooth protocol
+crccheck>=1.3.0
+
+# Utilities
+tenacity>=8.2.0
+
+# Secure credential storage (uses Windows Credential Manager)
+keyring>=24.0.0
+
