@@ -27,6 +27,7 @@ jobs:
           pip install pyinstaller
 
       - name: Build executable
+        shell: pwsh
         run: |
           pyinstaller --name "AC-Infinity-Controller" `
             --onefile `

@@ -143,7 +143,7 @@ The Bluetooth protocol uses BLE (Bluetooth Low Energy) with custom GATT characte
 This project uses GitHub Actions to automatically build Windows executables. To create a new release:
 
 ```bash
-git tag v1.0.0
+git tag v1.0.0 or git tag -a v1.0.0 -m "Release version 1.0.0"
 git push origin v1.0.0
 ```
 

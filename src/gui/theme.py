@@ -38,17 +38,21 @@ COLORS = {
 }
 
 # Font configurations
+# Using Consolas as fallback since JetBrains Mono may not be installed
+# Consolas is included with Windows by default
+MONO_FONT = "Consolas"  # Fallback: "JetBrains Mono" if installed
+
 FONTS = {
-    "heading_xl": ("JetBrains Mono", 28, "bold"),
-    "heading_lg": ("JetBrains Mono", 22, "bold"),
-    "heading_md": ("JetBrains Mono", 18, "bold"),
-    "heading_sm": ("JetBrains Mono", 14, "bold"),
+    "heading_xl": (MONO_FONT, 28, "bold"),
+    "heading_lg": (MONO_FONT, 22, "bold"),
+    "heading_md": (MONO_FONT, 18, "bold"),
+    "heading_sm": (MONO_FONT, 14, "bold"),
     "body": ("Segoe UI", 13, "normal"),
     "body_bold": ("Segoe UI", 13, "bold"),
     "small": ("Segoe UI", 11, "normal"),
-    "mono": ("JetBrains Mono", 12, "normal"),
-    "mono_lg": ("JetBrains Mono", 24, "bold"),
-    "value_display": ("JetBrains Mono", 32, "bold"),
+    "mono": (MONO_FONT, 12, "normal"),
+    "mono_lg": (MONO_FONT, 24, "bold"),
+    "value_display": (MONO_FONT, 32, "bold"),
 }
 
 

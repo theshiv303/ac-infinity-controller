@@ -78,6 +78,7 @@ class ACInfinityWiFiClient:
         normalized_password = self._password[:25]
         
         try:
+            # Note: "appPasswordl" is NOT a typo - AC Infinity's API actually uses this key
             response = await self._post(
                 API_URL_LOGIN,
                 {"appEmail": self._email, "appPasswordl": normalized_password},
