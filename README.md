@@ -37,12 +37,20 @@ A modern Windows desktop application for controlling AC Infinity devices. This a
 
 ## Installation
 
-### Prerequisites
+### Option 1: Download Pre-built Executable (Easiest)
+
+1. Go to the [Releases](https://github.com/theshiv303/ac-infinity-controller/releases) page
+2. Download `AC-Infinity-Controller.exe` from the latest release
+3. Run the executable - no Python installation required!
+
+### Option 2: Run from Source
+
+#### Prerequisites
 - Python 3.10 or higher
 - Windows 10/11
 - Bluetooth adapter (for Bluetooth connections)
 
-### Setup
+#### Setup
 
 1. Clone or download this repository:
 ```bash
@@ -129,6 +137,17 @@ The Wi-Fi API communicates with AC Infinity's cloud servers (`acinfinityserver.c
 The Bluetooth protocol uses BLE (Bluetooth Low Energy) with custom GATT characteristics:
 - Read UUID: `70d51002-2c7f-4e75-ae8a-d758951ce4e0`
 - Write UUID: `70d51001-2c7f-4e75-ae8a-d758951ce4e0`
+
+## Building Releases
+
+This project uses GitHub Actions to automatically build Windows executables. To create a new release:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+This will trigger a build and create a new Release with the `.exe` file attached.
 
 ## Acknowledgments
 
